@@ -96,7 +96,7 @@ It also helped me better understand how to retrieve and work with structured dat
 **Note:** Make sure the Chinook SQLite database is available in the `database` directory before running the notebook.
 ## Project URL
 
-GitHub Repository: https://github.com/Ashraf3x/SQL-Python-Integration
+ [roadmap.sh/projects/querying-sql-python](https://roadmap.sh/projects/querying-sql-python)
 ## Note
 
 This is a personal learning and practice project, not a production application. Its purpose is to apply database concepts, experiment with SQL queries, and improve my practical programming skills.
