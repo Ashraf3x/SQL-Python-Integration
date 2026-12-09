@@ -1,0 +1,166 @@
+ArtistId,artist_name,total_tracks,total_sold,total_revenue
+90,Iron Maiden,123,140,138.6
+150,U2,91,107,105.92999999999999
+50,Metallica,79,91,90.09
+22,Led Zeppelin,77,87,86.13
+149,Lost,40,41,81.59
+156,The Office,22,25,49.75
+113,Os Paralamas Do Sucesso,39,45,44.55
+58,Deep Purple,41,44,43.56
+82,Faith No More,36,42,41.58
+81,Eric Clapton,35,40,39.6
+124,R.E.M.,32,39,38.61
+51,Queen,33,37,36.63
+76,Creedence Clearwater Revival,31,37,36.63
+158,Battlestar Galactica (Classic),18,18,35.82
+88,Guns N' Roses,31,36,35.64
+146,Titãs,28,34,33.66
+54,Green Day,27,33,32.67
+118,Pearl Jam,30,32,31.68
+52,Kiss,25,31,30.69
+21,Various Artists,27,29,28.71
+152,Van Halen,26,29,28.71
+17,Chico Buarque,23,27,26.73
+127,Red Hot Chili Peppers,24,27,26.73
+148,Heroes,11,13,25.87
+100,Lenny Kravitz,25,26,25.74
+18,Chico Science & Nação Zumbi,22,25,24.75
+147,Battlestar Galactica,11,12,23.88
+114,Ozzy Osbourne,20,24,23.759999999999998
+131,Smashing Pumpkins,19,24,23.759999999999998
+145,Tim Maia,21,24,23.759999999999998
+6,Antônio Carlos Jobim,17,22,21.78
+84,Foo Fighters,20,22,21.78
+16,Caetano Veloso,18,21,20.79
+77,Cássia Eller,18,21,20.79
+27,Gilberto Gil,16,20,19.8
+53,Spyro Gyra,16,20,19.8
+144,The Who,17,19,18.81
+80,Djavan,14,18,17.82
+92,Jamiroquai,16,18,17.82
+142,The Rolling Stones,18,18,17.82
+252,Amy Winehouse,17,18,17.82
+68,Miles Davis,16,17,16.83
+69,Gene Krupa,13,17,16.83
+99,Legião Urbana,15,17,16.83
+143,The Tea Party,13,17,16.83
+1,AC/DC,13,16,15.84
+8,Audioslave,16,16,15.84
+19,Cidade Negra,15,16,15.84
+139,The Cult,14,16,15.84
+42,Milton Nascimento,13,15,14.85
+70,Toquinho & Vinícius,14,15,14.85
+132,Soundgarden,14,15,14.85
+137,The Black Crowes,12,14,13.86
+41,Elis Regina,12,13,12.87
+101,Lulu Santos,13,13,12.87
+111,O Terço,10,13,12.87
+14,Bruce Dickinson,11,12,11.879999999999999
+59,Santana,12,12,11.879999999999999
+91,James Brown,11,12,11.879999999999999
+110,Nirvana,12,12,11.879999999999999
+135,System Of A Down,9,12,11.879999999999999
+13,Body Count,9,11,10.89
+3,Aerosmith,9,10,9.9
+85,Frank Sinatra,10,10,9.9
+98,Judas Priest,8,10,9.9
+104,Marvin Gaye,8,10,9.9
+112,Olodum,8,10,9.9
+126,Raul Seixas,9,10,9.9
+130,Skank,10,10,9.9
+134,Stone Temple Pilots,9,10,9.9
+138,The Clash,9,10,9.9
+12,Black Sabbath,7,9,8.91
+56,Gonzaguinha,8,9,8.91
+89,Incognito,8,9,8.91
+116,Passengers,8,9,8.91
+121,Planet Hemp,7,9,8.91
+122,R.E.M. Feat. Kate Pearson,8,9,8.91
+133,Stevie Ray Vaughan & Double Trouble,8,9,8.91
+155,Zeca Pagodinho,9,9,8.91
+4,Alanis Morissette,7,8,7.92
+11,Black Label Society,8,8,7.92
+55,David Coverdale,7,8,7.92
+57,Os Mutantes,7,8,7.92
+83,Falamansa,7,8,7.92
+86,Funk Como Le Gusta,8,8,7.92
+87,Godsmack,7,8,7.92
+94,Jimi Hendrix,8,8,7.92
+103,Marisa Monte,8,8,7.92
+105,Men At Work,6,8,7.92
+115,Page & Plant,7,8,7.92
+151,UB40,7,8,7.92
+180,House Of Pain,8,8,7.92
+5,Alice In Chains,7,7,6.93
+15,Buddy Guy,6,7,6.93
+24,Marcos Valle,7,7,6.93
+36,O Rappa,7,7,6.93
+78,Def Leppard,7,7,6.93
+93,JET,6,7,6.93
+109,Mötley Crüe,7,7,6.93
+125,Raimundos,6,7,6.93
+141,The Police,7,7,6.93
+9,BackBeat,6,6,5.9399999999999995
+37,Ed Motta,6,6,5.9399999999999995
+46,Jorge Ben,6,6,5.9399999999999995
+72,Vinícius De Moraes,6,6,5.9399999999999995
+96,Jota Quest,6,6,5.9399999999999995
+97,João Suplicy,6,6,5.9399999999999995
+106,Motörhead,6,6,5.9399999999999995
+108,Mônica Marianno,6,6,5.9399999999999995
+128,Rush,6,6,5.9399999999999995
+153,Velvet Revolver,6,6,5.9399999999999995
+2,Accept,4,5,4.95
+20,Cláudio Zoli,4,5,4.95
+102,Marillion,5,5,4.95
+117,Paul D'Ianno,5,5,4.95
+136,"Terry Bozzio, Tony Levin & Steve Stevens",5,5,4.95
+179,Scorpions,5,5,4.95
+159,Aquaman,1,2,3.98
+7,Apocalyptica,3,4,3.96
+10,Billy Cobham,4,4,3.96
+23,Frank Zappa & Captain Beefheart,4,4,3.96
+79,Dennis Chambers,4,4,3.96
+95,Joe Satriani,4,4,3.96
+120,Pink Floyd,4,4,3.96
+140,The Doors,4,4,3.96
+204,Temple of the Dog,4,4,3.96
+205,Chris Cornell,4,4,3.96
+245,Michael Tilson Thomas & San Francisco Symphony,2,3,2.9699999999999998
+226,Eugene Ormandy,2,2,1.98
+233,Chicago Symphony Orchestra & Fritz Reiner,1,2,1.98
+248,Berliner Philharmoniker & Herbert Von Karajan,2,2,1.98
+257,"Academy of St. Martin in the Fields, Sir Neville Marriner & Thurston Dart",1,2,1.98
+263,"Equale Brass Ensemble, John Eliot Gardiner & Munich Monteverdi Orchestra and Choir",1,2,1.98
+272,Emerson String Quartet,1,2,1.98
+157,Dread Zeppelin,1,1,0.99
+198,Habib Koité and Bamada,1,1,0.99
+200,The Posies,1,1,0.99
+201,Luciana Souza/Romero Lubambo,1,1,0.99
+208,English Concert & Trevor Pinnock,1,1,0.99
+212,Yo-Yo Ma,1,1,0.99
+213,Scholars Baroque Ensemble,1,1,0.99
+214,Academy of St. Martin in the Fields & Sir Neville Marriner,1,1,0.99
+217,Royal Philharmonic Orchestra & Sir Thomas Beecham,1,1,0.99
+221,Sir Georg Solti & Wiener Philharmoniker,1,1,0.99
+222,"Academy of St. Martin in the Fields, John Birch, Sir Neville Marriner & Sylvia McNair",1,1,0.99
+234,Orchestra of The Age of Enlightenment,1,1,0.99
+235,"Emanuel Ax, Eugene Ormandy & Philadelphia Orchestra",1,1,0.99
+237,Berliner Philharmoniker & Hans Rosbaud,1,1,0.99
+238,Maurizio Pollini,1,1,0.99
+241,"Felix Schmidt, London Symphony Orchestra & Rafael Frühbeck de Burgos",1,1,0.99
+242,Edo de Waart & San Francisco Symphony,1,1,0.99
+243,Antal Doráti & London Symphony Orchestra,1,1,0.99
+247,The King's Singers,1,1,0.99
+253,Calexico,1,1,0.99
+254,Otto Klemperer & Philharmonia Orchestra,1,1,0.99
+255,Yehudi Menuhin,1,1,0.99
+256,Philharmonia Orchestra & Sir Neville Marriner,1,1,0.99
+259,The 12 Cellists of The Berlin Philharmonic,1,1,0.99
+260,Adrian Leaper & Doreen de Feis,1,1,0.99
+261,"Roger Norrington, London Classical Players",1,1,0.99
+264,Kent Nagano and Orchestre de l'Opéra de Lyon,1,1,0.99
+265,Julian Bream,1,1,0.99
+266,Martin Roscoe,1,1,0.99
+267,Göteborgs Symfoniker & Neeme Järvi,1,1,0.99
+269,Michele Campanella,1,1,0.99

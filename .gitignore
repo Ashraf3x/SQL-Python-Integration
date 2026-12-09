@@ -1,0 +1,15 @@
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
