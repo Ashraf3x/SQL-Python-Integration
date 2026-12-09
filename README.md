@@ -1,4 +1,4 @@
-SQL & Python Practice Project
+## SQL & Python Practice Project
 
 ## About This Project
 This is a personal practice project I built as part of my learning journey as a Backend Developer.
